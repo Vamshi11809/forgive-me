@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>One Question</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      text-align: center;
+    }
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+    h1 {
+      margin-bottom: 30px;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #no {
+      background-color: #f44336;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1 id="message">Do you forgive me?</h1>
+    <button id="yes" onclick="forgiven()">Yes</button>
+    <button id="no" onclick="noClicked()">No</button>
+  </div>
+
+<script>
+  const messages = [
+    "Wait… you’re serious kutti🐕🥹merepe itna gussa kyu?",
+    "abb toh sorry yaar baat toh kar isss kutte sei😭",
+    "kutte ko kon kilyega abb🥹🥺🐕🥹",
+    "mere baby dragon lava beh raha hai tujse 🌋🔥",
+    "shant ho ja 🥶😚💋mere cute sa kutti ho na😭",
+    "At this point I deserve a Nobel Prize for patience🥺hai na kutti🫴",
+    "maza aa raha hai na tumhe😭 baby🥺",
+    "yrr abb toh mann jaa bby 🥹",
+    "Last chance before I send puppy eyes 🥺"
+  ];
+
+  let count = 0;
+
+  function noClicked() {
+    if (count < messages.length) {
+      document.getElementById("message").innerText = messages[count];
+      count++;
+    } else {
+      document.getElementById("message").innerText =
+        "Okay I surrender. But I still care about you ❤️";
+    }
+  }
+
+  function forgiven() {
+    document.body.innerHTML = `
+      <div style="
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-family:Arial;
+        background:linear-gradient(135deg,#a1ffce,#faffd1);
+        text-align:center;">
+        <h1>Thank you 🥹<br>I promise to do better ❤️</h1>
+      </div>
+    `;
+  }
+</script>
+
+</body>
+</html>
